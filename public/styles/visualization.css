@@ -1,0 +1,214 @@
+/* Visualization Styles for SVG Diagrams */
+
+.visualization-container {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visualization-svg {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+}
+
+/* Foundation drawing */
+.foundation-rect {
+  fill: #7f8c8d;
+  stroke: #2c3e50;
+  stroke-width: 2;
+}
+
+.foundation-hatch {
+  fill: url(#hatch-pattern);
+}
+
+/* Soil layers */
+.soil-layer {
+  stroke: var(--color-border-dark);
+  stroke-width: 1;
+}
+
+.soil-layer--sand {
+  fill: var(--soil-sand);
+}
+
+.soil-layer--clay {
+  fill: var(--soil-clay);
+}
+
+.soil-layer--gravel {
+  fill: var(--soil-gravel);
+}
+
+.soil-layer--silt {
+  fill: var(--soil-silt);
+}
+
+.soil-layer--rock {
+  fill: var(--soil-rock);
+}
+
+/* Ground surface */
+.ground-surface {
+  stroke: #27ae60;
+  stroke-width: 2;
+  fill: none;
+}
+
+.ground-hatch {
+  stroke: #27ae60;
+  stroke-width: 1;
+}
+
+/* Groundwater */
+.groundwater-line {
+  stroke: #3498db;
+  stroke-width: 2;
+  stroke-dasharray: 8, 4;
+}
+
+.groundwater-symbol {
+  fill: #3498db;
+}
+
+/* Failure surface (Bruchfigur) */
+.failure-surface {
+  fill: none;
+  stroke: var(--color-danger);
+  stroke-width: 2;
+  stroke-dasharray: 5, 3;
+}
+
+.failure-zone {
+  fill: rgba(231, 76, 60, 0.1);
+  stroke: none;
+}
+
+/* Load arrows */
+.load-arrow {
+  fill: var(--color-primary);
+  stroke: var(--color-primary-dark);
+  stroke-width: 1;
+}
+
+.load-arrow-line {
+  stroke: var(--color-primary);
+  stroke-width: 3;
+  marker-end: url(#arrowhead);
+}
+
+.horizontal-load {
+  stroke: var(--color-warning);
+  fill: var(--color-warning);
+}
+
+/* Dimension lines */
+.dimension-line {
+  stroke: var(--color-text-muted);
+  stroke-width: 1;
+}
+
+.dimension-tick {
+  stroke: var(--color-text-muted);
+  stroke-width: 1;
+}
+
+.dimension-text {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--color-text);
+  text-anchor: middle;
+}
+
+.dimension-label {
+  font-family: var(--font-family);
+  font-size: 10px;
+  fill: var(--color-text-muted);
+  text-anchor: middle;
+}
+
+/* Layer labels */
+.layer-label {
+  font-family: var(--font-family);
+  font-size: 11px;
+  fill: var(--color-text);
+}
+
+.layer-params {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  fill: var(--color-text-muted);
+}
+
+/* Annotations */
+.annotation {
+  font-family: var(--font-family);
+  font-size: 10px;
+  fill: var(--color-text-muted);
+}
+
+.annotation-box {
+  fill: white;
+  stroke: var(--color-border);
+  stroke-width: 1;
+}
+
+/* SVG Patterns */
+.pattern-sand {
+  fill: url(#pattern-sand);
+}
+
+.pattern-clay {
+  fill: url(#pattern-clay);
+}
+
+.pattern-gravel {
+  fill: url(#pattern-gravel);
+}
+
+/* Coordinate system */
+.axis-line {
+  stroke: var(--color-text-light);
+  stroke-width: 1;
+}
+
+.axis-label {
+  font-family: var(--font-family);
+  font-size: 10px;
+  fill: var(--color-text-muted);
+}
+
+/* Interactive elements */
+.interactive-element {
+  cursor: pointer;
+  transition: opacity var(--transition-fast);
+}
+
+.interactive-element:hover {
+  opacity: 0.8;
+}
+
+/* Print styles for visualization */
+@media print {
+  .visualization-container {
+    border: 1px solid #ccc;
+    box-shadow: none;
+    page-break-inside: avoid;
+  }
+
+  .failure-surface {
+    stroke: #c0392b;
+  }
+
+  .load-arrow,
+  .load-arrow-line {
+    stroke: #2980b9;
+    fill: #2980b9;
+  }
+}

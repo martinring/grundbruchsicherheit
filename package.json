@@ -1,0 +1,19 @@
+{
+  "name": "grundbruchsicherheit",
+  "version": "1.0.0",
+  "description": "Berechnung der Grundbruchsicherheit nach DIN 4017:2006-03",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --bun run serve.js",
+    "serve": "bun --bun run serve.js"
+  },
+  "keywords": [
+    "geotechnik",
+    "grundbruch",
+    "din4017",
+    "fundament",
+    "tragfähigkeit"
+  ],
+  "author": "",
+  "license": "MIT"
+}

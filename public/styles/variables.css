@@ -1,0 +1,97 @@
+/* CSS Custom Properties - Professional Engineering Theme */
+
+:root {
+  /* Colors - Neutral professional palette */
+  --color-bg: #f5f6f8;
+  --color-bg-card: #ffffff;
+  --color-bg-input: #ffffff;
+  --color-bg-header: #2c3e50;
+  --color-bg-section: #ecf0f1;
+
+  --color-text: #2c3e50;
+  --color-text-muted: #7f8c8d;
+  --color-text-light: #95a5a6;
+  --color-text-inverse: #ffffff;
+
+  --color-primary: #3498db;
+  --color-primary-dark: #2980b9;
+  --color-secondary: #34495e;
+
+  --color-success: #27ae60;
+  --color-success-bg: #d5f4e0;
+  --color-warning: #f39c12;
+  --color-warning-bg: #fef3d0;
+  --color-danger: #e74c3c;
+  --color-danger-bg: #fde0dd;
+
+  --color-border: #dce1e6;
+  --color-border-dark: #bdc3c7;
+
+  /* Soil layer colors */
+  --soil-sand: #e6d5a8;
+  --soil-clay: #b89470;
+  --soil-gravel: #a9a9a9;
+  --soil-silt: #d4c4a8;
+  --soil-rock: #808080;
+
+  /* Typography */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+
+  --font-size-xs: 0.7rem;
+  --font-size-sm: 0.8rem;
+  --font-size-base: 0.875rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.125rem;
+  --font-size-2xl: 1.25rem;
+  --font-size-3xl: 1.5rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+
+  /* Spacing - Compact for professional layout */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Border radius */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+
+  /* Layout */
+  --header-height: 48px;
+  --sidebar-width: 320px;
+  --input-height: 28px;
+  --button-height: 28px;
+}
+
+/* Print overrides */
+@media print {
+  :root {
+    --color-bg: #ffffff;
+    --color-bg-card: #ffffff;
+    --color-bg-section: #ffffff;
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+  }
+}
