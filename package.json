@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "bun --bun run serve.js",
-    "serve": "bun --bun run serve.js"
+    "serve": "bun --bun run serve.js",
+    "test": "bun test"
   },
   "keywords": [
     "geotechnik",
